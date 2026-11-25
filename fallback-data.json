@@ -33,53 +33,6 @@
             ]
         },
         {
-            "name": "sorteador-pelada",
-            "html_url": "https://github.com/WevertonGomesCosta/sorteador-pelada",
-            "homepage": "https://sorteador-pelada.streamlit.app/",
-            "description": "Aplicação web em Streamlit para montar times de pelada de forma equilibrada, utilizando otimização baseada em notas e atributos dos jogadores.",
-            "language": "Python",
-            "stargazers_count": 0,
-            "forks_count": 0,
-            "updated_at": "2026-11-05T11:25:13Z",
-            "topics": [
-                "google-sheets",
-                "optimization",
-                "pulp",
-                "python",
-                "sports-analytics",
-                "streamlit",
-                "streamlit-app",
-                "team-balancer",
-                "team-generator",
-                "web-app"
-            ]
-        },
-        {
-            "name": "WevertonGomesCosta.github.io",
-            "html_url": "https://github.com/WevertonGomesCosta/WevertonGomesCosta.github.io",
-            "homepage": "https://wevertongomescosta.github.io",
-            "description": "Desenvolvi este site do zero como um hub central para minha atuação (CEO, Pesquisador, Cientista de Dados), focado em automação, reprodutibilidade e clareza.  Configurei rotinas em R e Python que consomem as APIs do GitHub e Google Scholar, atualizando automaticamente minhas listas de projetos e publicações.  Implementei suporte multilíngue.",
-            "language": "Python",
-            "stargazers_count": 1,
-            "forks_count": 0,
-            "updated_at": "2026-11-12T15:43:40Z",
-            "topics": [
-                "pessoal",
-                "site"
-            ]
-        },
-        {
-            "name": "Bayesian-ridge-regression-papaya",
-            "html_url": "https://github.com/WevertonGomesCosta/Bayesian-ridge-regression-papaya",
-            "homepage": "https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/",
-            "description": "Genomic prediction and selection in papaya using Bayesian regression, RR-BLUP, and GBLUP",
-            "language": "R",
-            "stargazers_count": 1,
-            "forks_count": 0,
-            "updated_at": "2026-11-06T23:31:57Z",
-            "topics": []
-        },
-        {
             "name": "Integrating-nir-genomic-kernel",
             "html_url": "https://github.com/WevertonGomesCosta/Integrating-nir-genomic-kernel",
             "homepage": "https://wevertongomescosta.github.io/Integrating-nir-genomic-kernel/",
@@ -108,6 +61,53 @@
                 "snps",
                 "spectroscopy"
             ]
+        },
+        {
+            "name": "WevertonGomesCosta.github.io",
+            "html_url": "https://github.com/WevertonGomesCosta/WevertonGomesCosta.github.io",
+            "homepage": "https://wevertongomescosta.github.io",
+            "description": "Desenvolvi este site do zero como um hub central para minha atuação (CEO, Pesquisador, Cientista de Dados), focado em automação, reprodutibilidade e clareza.  Configurei rotinas em R e Python que consomem as APIs do GitHub e Google Scholar, atualizando automaticamente minhas listas de projetos e publicações.  Implementei suporte multilíngue.",
+            "language": "Python",
+            "stargazers_count": 1,
+            "forks_count": 0,
+            "updated_at": "2026-11-12T15:43:40Z",
+            "topics": [
+                "pessoal",
+                "site"
+            ]
+        },
+        {
+            "name": "sorteador-pelada",
+            "html_url": "https://github.com/WevertonGomesCosta/sorteador-pelada",
+            "homepage": "https://sorteador-pelada.streamlit.app/",
+            "description": "Aplicação web em Streamlit para montar times de pelada de forma equilibrada, utilizando otimização baseada em notas e atributos dos jogadores.",
+            "language": "Python",
+            "stargazers_count": 0,
+            "forks_count": 0,
+            "updated_at": "2026-11-05T11:25:13Z",
+            "topics": [
+                "google-sheets",
+                "optimization",
+                "pulp",
+                "python",
+                "sports-analytics",
+                "streamlit",
+                "streamlit-app",
+                "team-balancer",
+                "team-generator",
+                "web-app"
+            ]
+        },
+        {
+            "name": "Bayesian-ridge-regression-papaya",
+            "html_url": "https://github.com/WevertonGomesCosta/Bayesian-ridge-regression-papaya",
+            "homepage": "https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/",
+            "description": "Genomic prediction and selection in papaya using Bayesian regression, RR-BLUP, and GBLUP",
+            "language": "R",
+            "stargazers_count": 1,
+            "forks_count": 0,
+            "updated_at": "2026-11-06T23:31:57Z",
+            "topics": []
         },
         {
             "name": "nonlinear-ge-interaction-shap",
@@ -529,7 +529,7 @@
             "topics": []
         }
     ],
-    "lastUpdated": "18/11/2026 15:07",
+    "lastUpdated": "25/11/2026 16:20",
     "academicData": {
         "google_scholar": {
             "profile": {
@@ -585,12 +585,12 @@
                         },
                         {
                             "year": 2022,
-                            "citations": 18,
+                            "citations": 17,
                             "publications": 5
                         },
                         {
                             "year": 2023,
-                            "citations": 27,
+                            "citations": 28,
                             "publications": 3
                         },
                         {
@@ -685,10 +685,10 @@
                     "doiLink": null
                 },
                 {
-                    "title": "Methods of adaptability and stability applied to the improvement of flooded rice.",
+                    "title": "Methods of adaptability and stability applied to the improvement of flooded rice",
                     "year": "2020",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:d1gkVwhDpl0C",
-                    "journalTitle": "N/A",
+                    "journalTitle": "Genet. Mol. Res 19 (3), GMR18434-GMR18434, 2020",
                     "cited_by": {
                         "value": 12
                     },
@@ -1079,8 +1079,8 @@
                     "table": [
                         {
                             "citations": {
-                                "all": 142,
-                                "since_2021": 140
+                                "all": 144,
+                                "since_2021": 142
                             }
                         },
                         {
@@ -1134,7 +1134,7 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 37,
+                            "citations": 39,
                             "publications": 3
                         }
                     ]
@@ -1733,17 +1733,17 @@
     "sourceStates": {
         "github": {
             "status": "current",
-            "last_valid_at": "2026-11-18T15:07:43",
+            "last_valid_at": "2026-11-25T16:20:20",
             "error_code": null
         },
         "google_scholar": {
             "status": "current",
-            "last_valid_at": "2026-11-18T15:07:43",
+            "last_valid_at": "2026-11-25T16:20:20",
             "error_code": null
         },
         "scopus": {
             "status": "current",
-            "last_valid_at": "2026-11-18T15:07:43",
+            "last_valid_at": "2026-11-25T16:20:20",
             "error_code": null
         },
         "web_of_science": {
