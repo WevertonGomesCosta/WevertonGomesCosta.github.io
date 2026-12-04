@@ -529,19 +529,19 @@
             "topics": []
         }
     ],
-    "lastUpdated": "25/11/2026 16:20",
+    "lastUpdated": "04/12/2026 11:54",
     "academicData": {
         "google_scholar": {
             "profile": {
                 "source": "Google Scholar",
                 "source_name": "Google Scholar",
-                "total_publications": 38,
+                "total_publications": 37,
                 "cited_by": {
                     "table": [
                         {
                             "citations": {
-                                "all": 213,
-                                "since_2021": 204
+                                "all": 216,
+                                "since_2021": 207
                             }
                         },
                         {
@@ -595,17 +595,17 @@
                         },
                         {
                             "year": 2024,
-                            "citations": 37,
-                            "publications": 8
+                            "citations": 36,
+                            "publications": 7
                         },
                         {
                             "year": 2025,
-                            "citations": 48,
+                            "citations": 49,
                             "publications": 3
                         },
                         {
                             "year": 2026,
-                            "citations": 54,
+                            "citations": 55,
                             "publications": 5
                         }
                     ]
@@ -618,7 +618,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:9yKSN-GCB0IC",
                     "journalTitle": "Euphytica 215 (10), 178, 2019",
                     "cited_by": {
-                        "value": 35
+                        "value": 36
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -738,7 +738,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:_FxGoFyzp5QC",
                     "journalTitle": "Euphytica 218 (9), 124, 2022",
                     "cited_by": {
-                        "value": 8
+                        "value": 7
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -829,6 +829,18 @@
                     "doiLink": null
                 },
                 {
+                    "title": "Comparison of Machine Learning Methods for Marker Identification in GWAS",
+                    "year": "2026",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:ZeXyd9-uunAC",
+                    "journalTitle": "International Journal of Plant Biology 17 (1), 6, 2026",
+                    "cited_by": {
+                        "value": 2
+                    },
+                    "source": "Google Scholar",
+                    "doi": null,
+                    "doiLink": null
+                },
+                {
                     "title": "Rapid detection of bromatological and chemical biomarkers of clones tolerant to eucalyptus physiological disorder",
                     "year": "2024",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:aqlVkmm33-oC",
@@ -853,10 +865,22 @@
                     "doiLink": null
                 },
                 {
-                    "title": "Comparison of Machine Learning Methods for Marker Identification in GWAS",
-                    "year": "2026",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:ZeXyd9-uunAC",
-                    "journalTitle": "International Journal of Plant Biology 17 (1), 6, 2026",
+                    "title": "Beyond the Wood Log: Relationships Among Bark Anatomy, Stem Diameter, and Tolerance to Eucalypt Physiological Disorder (EPD) in Cultivated Clones of Eucalyptus grandis Hill Ex …",
+                    "year": "2025",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:dhFuZR0502QC",
+                    "journalTitle": "International Journal of Plant Biology 16 (4), 124, 2025",
+                    "cited_by": {
+                        "value": 1
+                    },
+                    "source": "Google Scholar",
+                    "doi": null,
+                    "doiLink": null
+                },
+                {
+                    "title": "Linking bark anatomy to Eucalyptus Physiological Disorder (EPD) in commercial clones",
+                    "year": "2025",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:QIV2ME_5wuYC",
+                    "journalTitle": "International Journal of Horticultural Science 31, 73-87., 2025",
                     "cited_by": {
                         "value": 1
                     },
@@ -949,46 +973,10 @@
                     "doiLink": null
                 },
                 {
-                    "title": "Beyond the Wood Log: Relationships Among Bark Anatomy, Stem Diameter, and Tolerance to Eucalypt Physiological Disorder (EPD) in Cultivated Clones of Eucalyptus grandis Hill Ex …",
-                    "year": "2025",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:dhFuZR0502QC",
-                    "journalTitle": "International Journal of Plant Biology 16 (4), 124, 2025",
-                    "cited_by": {
-                        "value": null
-                    },
-                    "source": "Google Scholar",
-                    "doi": null,
-                    "doiLink": null
-                },
-                {
-                    "title": "Linking bark anatomy to Eucalyptus Physiological Disorder (EPD) in commercial clones",
-                    "year": "2025",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:QIV2ME_5wuYC",
-                    "journalTitle": "International Journal of Horticultural Science 31, 73-87., 2025",
-                    "cited_by": {
-                        "value": null
-                    },
-                    "source": "Google Scholar",
-                    "doi": null,
-                    "doiLink": null
-                },
-                {
                     "title": "Trait prediction through computational intelligence and machine learning applied to soybean (Glycine max) breeding in shaded environments",
                     "year": "2024",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:Zph67rFs4hoC",
                     "journalTitle": "bioRxiv, 2024.01. 31.578252, 2024",
-                    "cited_by": {
-                        "value": null
-                    },
-                    "source": "Google Scholar",
-                    "doi": null,
-                    "doiLink": null
-                },
-                {
-                    "title": "Bayesian inference applied to soybean grown under different shading levels",
-                    "year": "2024",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:mB3voiENLucC",
-                    "journalTitle": "Sci. Agric 81, e20220233, 2024",
                     "cited_by": {
                         "value": null
                     },
@@ -1079,8 +1067,8 @@
                     "table": [
                         {
                             "citations": {
-                                "all": 144,
-                                "since_2021": 142
+                                "all": 145,
+                                "since_2021": 143
                             }
                         },
                         {
@@ -1134,7 +1122,7 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 39,
+                            "citations": 40,
                             "publications": 3
                         }
                     ]
@@ -1151,8 +1139,8 @@
                     "table": [
                         {
                             "citations": {
-                                "all": 120,
-                                "since_2021": 118
+                                "all": 124,
+                                "since_2021": 122
                             }
                         },
                         {
@@ -1206,7 +1194,7 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 31,
+                            "citations": 35,
                             "publications": 2
                         }
                     ]
@@ -1219,7 +1207,7 @@
                     "doi": "10.1016/j.csbj.2022.09.029",
                     "link": "https://doi.org/10.1016/j.csbj.2022.09.029",
                     "cited_by": {
-                        "value": 19
+                        "value": 20
                     },
                     "source": "Web of Science"
                 },
@@ -1229,7 +1217,7 @@
                     "doi": "10.1007/s10681-019-2499-x",
                     "link": "https://doi.org/10.1007/s10681-019-2499-x",
                     "cited_by": {
-                        "value": 16
+                        "value": 17
                     },
                     "source": "Web of Science"
                 },
@@ -1239,7 +1227,7 @@
                     "doi": "10.1016/j.livsci.2024.105433",
                     "link": "https://doi.org/10.1016/j.livsci.2024.105433",
                     "cited_by": {
-                        "value": 14
+                        "value": 15
                     },
                     "source": "Web of Science"
                 },
@@ -1344,6 +1332,16 @@
                     "source": "Web of Science"
                 },
                 {
+                    "title": "Comparison of supervised machine learning and variable selection methods for body weight prediction of growth pigs using image processing data",
+                    "year": "2024",
+                    "doi": "10.37496/rbz5320240001",
+                    "link": "https://doi.org/10.37496/rbz5320240001",
+                    "cited_by": {
+                        "value": 3
+                    },
+                    "source": "Web of Science"
+                },
+                {
                     "title": "Genetic diversity and interaction between the maintainers of commercial soybean cultivars using self-organizing maps",
                     "year": "2022",
                     "doi": "10.1002/csc2.20816",
@@ -1360,16 +1358,6 @@
                     "link": "https://doi.org/10.4238/gmr18332",
                     "cited_by": {
                         "value": 3
-                    },
-                    "source": "Web of Science"
-                },
-                {
-                    "title": "Comparison of supervised machine learning and variable selection methods for body weight prediction of growth pigs using image processing data",
-                    "year": "2024",
-                    "doi": "10.37496/rbz5320240001",
-                    "link": "https://doi.org/10.37496/rbz5320240001",
-                    "cited_by": {
-                        "value": 2
                     },
                     "source": "Web of Science"
                 },
@@ -1738,17 +1726,17 @@
         },
         "google_scholar": {
             "status": "current",
-            "last_valid_at": "2026-11-25T16:20:20",
+            "last_valid_at": "2026-12-04T11:54:17",
             "error_code": null
         },
         "scopus": {
             "status": "current",
-            "last_valid_at": "2026-11-25T16:20:20",
+            "last_valid_at": "2026-12-04T11:54:17",
             "error_code": null
         },
         "web_of_science": {
             "status": "current",
-            "last_valid_at": "2026-11-09T09:22:23",
+            "last_valid_at": "2026-12-04T11:54:17",
             "error_code": null
         },
         "orcid": {

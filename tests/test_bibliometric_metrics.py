@@ -271,12 +271,43 @@ class TestBibliometricMetricsBuilder(unittest.TestCase):
         })
         self.assertLessEqual(wos_linked, total_publications)
 
+        scholar_links = [
+            link
+            for link in source_links["sources"]["google_scholar"]["links"]
+            if link["role"] == "primary"
+        ]
+        scholar_articles = fallback["academicData"]["google_scholar"][
+            "articles"
+        ]
+        scholar_index = {
+            builder.extract_record_id("google_scholar", article): article
+            for article in scholar_articles
+        }
+        self.assertEqual(len(scholar_index), len(scholar_articles))
+
+        for link in scholar_links:
+            self.assertIn(link["record_id"], scholar_index)
+
+        scholar_observed = sum(
+            builder.citation_value(
+                scholar_index[link["record_id"]],
+                source="google_scholar",
+                record_id=link["record_id"],
+            ) is not None
+            for link in scholar_links
+        )
+        scholar_unavailable = len(scholar_links) - scholar_observed
+
+        scholar_expected = {
+            "record_absent": total_publications - len(scholar_links)
+        }
+        if scholar_observed:
+            scholar_expected["observed"] = scholar_observed
+        if scholar_unavailable:
+            scholar_expected["value_unavailable"] = scholar_unavailable
+
         expected_current = {
-            "google_scholar": {
-                "observed": 23,
-                "value_unavailable": 6,
-                "record_absent": 5,
-            },
+            "google_scholar": scholar_expected,
             "scopus": {
                 "observed": 24,
                 "record_absent": 10,

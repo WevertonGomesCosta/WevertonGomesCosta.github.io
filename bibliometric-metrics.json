@@ -107,7 +107,7 @@
     "journal-2019-coffee-factor-analysis": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 35,
+        "citations": 36,
         "record_id": "eJNKcHsAAAAJ:9yKSN-GCB0IC",
         "status": "observed"
       },
@@ -125,7 +125,7 @@
       },
       "web_of_science": {
         "alias_record_ids": [],
-        "citations": 16,
+        "citations": 17,
         "record_id": "doi:10.1007/s10681-019-2499-x",
         "status": "observed"
       }
@@ -387,7 +387,7 @@
       },
       "web_of_science": {
         "alias_record_ids": [],
-        "citations": 19,
+        "citations": 20,
         "record_id": "doi:10.1016/j.csbj.2022.09.029",
         "status": "observed"
       }
@@ -395,7 +395,7 @@
     "journal-2022-multitrait-bayesian-flooded-rice": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 8,
+        "citations": 7,
         "record_id": "eJNKcHsAAAAJ:_FxGoFyzp5QC",
         "status": "observed"
       },
@@ -647,7 +647,7 @@
       },
       "web_of_science": {
         "alias_record_ids": [],
-        "citations": 14,
+        "citations": 15,
         "record_id": "doi:10.1016/j.livsci.2024.105433",
         "status": "observed"
       }
@@ -673,7 +673,7 @@
       },
       "web_of_science": {
         "alias_record_ids": [],
-        "citations": 2,
+        "citations": 3,
         "record_id": "doi:10.37496/rbz5320240001",
         "status": "observed"
       }
@@ -707,9 +707,9 @@
     "journal-2025-linking-bark-anatomy-eucalyptus-epd": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": null,
+        "citations": 1,
         "record_id": "eJNKcHsAAAAJ:QIV2ME_5wuYC",
-        "status": "value_unavailable"
+        "status": "observed"
       },
       "orcid": {
         "alias_record_ids": [],
@@ -759,7 +759,7 @@
     "journal-2026-comparison-ml-marker-identification-gwas": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 1,
+        "citations": 2,
         "record_id": "eJNKcHsAAAAJ:ZeXyd9-uunAC",
         "status": "observed"
       },
@@ -889,7 +889,7 @@
   },
   "schema_version": "1.0.0",
   "source_snapshot": {
-    "fallback_last_updated": "25/11/2026 16:20",
+    "fallback_last_updated": "04/12/2026 11:54",
     "registry_updated_at": "2026-11-09",
     "source_links_schema_version": "1.0.0"
   }

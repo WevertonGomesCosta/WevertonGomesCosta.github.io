@@ -194,6 +194,16 @@ class TestBibliometricFrontendMigration(unittest.TestCase):
         scholar_articles = self.fallback["academicData"][
             "google_scholar"
         ]["articles"]
+        source_links = json.loads(
+            (ROOT / "bibliographic-source-links.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        linked_publications = {
+            link["publication_id"]
+            for link in source_links["sources"]["google_scholar"]["links"]
+            if link["role"] == "primary"
+        }
         mismatches = []
 
         for work in self.registry["works"]:
@@ -207,13 +217,21 @@ class TestBibliometricFrontendMigration(unittest.TestCase):
             if not is_citable:
                 continue
 
-            legacy = legacy_scholar_count(work, scholar_articles)
             metric = self.metrics["publications"][work["id"]][
                 "google_scholar"
             ]
+            if work["id"] not in linked_publications:
+                self.assertEqual(
+                    metric["status"], "record_absent", work["id"]
+                )
+                self.assertIsNone(metric["citations"], work["id"])
+                continue
+
+            legacy = legacy_scholar_count(work, scholar_articles)
             current = (
                 metric["citations"]
-                if metric["status"] == "observed"
+                if metric["status"] in {"observed", "stale"}
+                and metric["citations"] is not None
                 else 0
             )
             if current != legacy:
