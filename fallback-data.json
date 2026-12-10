@@ -529,7 +529,7 @@
             "topics": []
         }
     ],
-    "lastUpdated": "04/12/2026 11:54",
+    "lastUpdated": "09/12/2026 21:08",
     "academicData": {
         "google_scholar": {
             "profile": {
@@ -540,8 +540,8 @@
                     "table": [
                         {
                             "citations": {
-                                "all": 216,
-                                "since_2021": 207
+                                "all": 217,
+                                "since_2021": 208
                             }
                         },
                         {
@@ -585,12 +585,12 @@
                         },
                         {
                             "year": 2022,
-                            "citations": 17,
+                            "citations": 18,
                             "publications": 5
                         },
                         {
                             "year": 2023,
-                            "citations": 28,
+                            "citations": 27,
                             "publications": 3
                         },
                         {
@@ -605,7 +605,7 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 55,
+                            "citations": 56,
                             "publications": 5
                         }
                     ]
@@ -642,7 +642,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:M3ejUd6NZC8C",
                     "journalTitle": "Livestock Science 282, 105433, 2024",
                     "cited_by": {
-                        "value": 23
+                        "value": 24
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -1067,8 +1067,8 @@
                     "table": [
                         {
                             "citations": {
-                                "all": 145,
-                                "since_2021": 143
+                                "all": 146,
+                                "since_2021": 144
                             }
                         },
                         {
@@ -1124,6 +1124,11 @@
                             "year": 2026,
                             "citations": 40,
                             "publications": 3
+                        },
+                        {
+                            "year": 2027,
+                            "citations": 1,
+                            "publications": 0
                         }
                     ]
                 }
@@ -1726,12 +1731,12 @@
         },
         "google_scholar": {
             "status": "current",
-            "last_valid_at": "2026-12-04T11:54:17",
+            "last_valid_at": "2026-12-09T21:08:22",
             "error_code": null
         },
         "scopus": {
             "status": "current",
-            "last_valid_at": "2026-12-04T11:54:17",
+            "last_valid_at": "2026-12-09T21:08:22",
             "error_code": null
         },
         "web_of_science": {
