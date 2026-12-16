@@ -1,6 +1,31 @@
 {
     "githubRepos": [
         {
+            "name": "Bayesian-ridge-regression-papaya",
+            "html_url": "https://github.com/WevertonGomesCosta/Bayesian-ridge-regression-papaya",
+            "homepage": "https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/",
+            "description": "Genomic prediction and selection in papaya using Bayesian regression, RR-BLUP, and GBLUP",
+            "language": "R",
+            "stargazers_count": 1,
+            "forks_count": 0,
+            "updated_at": "2026-11-06T23:31:57Z",
+            "topics": []
+        },
+        {
+            "name": "WevertonGomesCosta.github.io",
+            "html_url": "https://github.com/WevertonGomesCosta/WevertonGomesCosta.github.io",
+            "homepage": "https://wevertongomescosta.github.io",
+            "description": "Desenvolvi este site do zero como um hub central para minha atuação (CEO, Pesquisador, Cientista de Dados), focado em automação, reprodutibilidade e clareza.  Configurei rotinas em R e Python que consomem as APIs do GitHub e Google Scholar, atualizando automaticamente minhas listas de projetos e publicações.  Implementei suporte multilíngue.",
+            "language": "Python",
+            "stargazers_count": 1,
+            "forks_count": 0,
+            "updated_at": "2026-11-12T15:43:40Z",
+            "topics": [
+                "pessoal",
+                "site"
+            ]
+        },
+        {
             "name": "Genomic-Prediction-using-Regularized-Artificial-Neural-Networks",
             "html_url": "https://github.com/WevertonGomesCosta/Genomic-Prediction-using-Regularized-Artificial-Neural-Networks",
             "homepage": "https://wevertongomescosta.github.io/Genomic-Prediction-using-Regularized-Artificial-Neural-Networks/",
@@ -63,20 +88,6 @@
             ]
         },
         {
-            "name": "WevertonGomesCosta.github.io",
-            "html_url": "https://github.com/WevertonGomesCosta/WevertonGomesCosta.github.io",
-            "homepage": "https://wevertongomescosta.github.io",
-            "description": "Desenvolvi este site do zero como um hub central para minha atuação (CEO, Pesquisador, Cientista de Dados), focado em automação, reprodutibilidade e clareza.  Configurei rotinas em R e Python que consomem as APIs do GitHub e Google Scholar, atualizando automaticamente minhas listas de projetos e publicações.  Implementei suporte multilíngue.",
-            "language": "Python",
-            "stargazers_count": 1,
-            "forks_count": 0,
-            "updated_at": "2026-11-12T15:43:40Z",
-            "topics": [
-                "pessoal",
-                "site"
-            ]
-        },
-        {
             "name": "sorteador-pelada",
             "html_url": "https://github.com/WevertonGomesCosta/sorteador-pelada",
             "homepage": "https://sorteador-pelada.streamlit.app/",
@@ -97,17 +108,6 @@
                 "team-generator",
                 "web-app"
             ]
-        },
-        {
-            "name": "Bayesian-ridge-regression-papaya",
-            "html_url": "https://github.com/WevertonGomesCosta/Bayesian-ridge-regression-papaya",
-            "homepage": "https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/",
-            "description": "Genomic prediction and selection in papaya using Bayesian regression, RR-BLUP, and GBLUP",
-            "language": "R",
-            "stargazers_count": 1,
-            "forks_count": 0,
-            "updated_at": "2026-11-06T23:31:57Z",
-            "topics": []
         },
         {
             "name": "nonlinear-ge-interaction-shap",
@@ -529,19 +529,19 @@
             "topics": []
         }
     ],
-    "lastUpdated": "09/12/2026 21:08",
+    "lastUpdated": "16/12/2026 16:28",
     "academicData": {
         "google_scholar": {
             "profile": {
                 "source": "Google Scholar",
                 "source_name": "Google Scholar",
-                "total_publications": 37,
+                "total_publications": 38,
                 "cited_by": {
                     "table": [
                         {
                             "citations": {
-                                "all": 217,
-                                "since_2021": 208
+                                "all": 218,
+                                "since_2021": 209
                             }
                         },
                         {
@@ -605,8 +605,8 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 56,
-                            "publications": 5
+                            "citations": 57,
+                            "publications": 6
                         }
                     ]
                 }
@@ -685,10 +685,10 @@
                     "doiLink": null
                 },
                 {
-                    "title": "Methods of adaptability and stability applied to the improvement of flooded rice",
+                    "title": "Methods of adaptability and stability applied to the improvement of flooded rice.",
                     "year": "2020",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:d1gkVwhDpl0C",
-                    "journalTitle": "Genet. Mol. Res 19 (3), GMR18434-GMR18434, 2020",
+                    "journalTitle": "N/A",
                     "cited_by": {
                         "value": 12
                     },
@@ -865,6 +865,18 @@
                     "doiLink": null
                 },
                 {
+                    "title": "Complex and Non-Linear Modeling of Genotype× Environment Interaction via Tree-Based Learning Algorithms and Shapley Decomposition",
+                    "year": "2026",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:R3hNpaxXUhUC",
+                    "journalTitle": "Agriculture 16 (20), 2290, 2026",
+                    "cited_by": {
+                        "value": 1
+                    },
+                    "source": "Google Scholar",
+                    "doi": null,
+                    "doiLink": null
+                },
+                {
                     "title": "Beyond the Wood Log: Relationships Among Bark Anatomy, Stem Diameter, and Tolerance to Eucalypt Physiological Disorder (EPD) in Cultivated Clones of Eucalyptus grandis Hill Ex …",
                     "year": "2025",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:dhFuZR0502QC",
@@ -913,10 +925,10 @@
                     "doiLink": null
                 },
                 {
-                    "title": "Complex and Non-Linear Modeling of Genotype× Environment Interaction via Tree-Based Learning Algorithms and Shapley Decomposition",
+                    "title": "BRS Cazumbá: Cassava cultivar for industry, with straight stems and high production of planting material",
                     "year": "2026",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:R3hNpaxXUhUC",
-                    "journalTitle": "Agriculture 16 (20), 2290, 2026",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:e5wmG9Sq2KIC",
+                    "journalTitle": "Crop Breeding and Applied Biotechnology 26 (4), e562526412-e562526412, 2026",
                     "cited_by": {
                         "value": null
                     },
@@ -1719,6 +1731,24 @@
                     "journalTitle": "N/A",
                     "link": null,
                     "source": "ORCID"
+                },
+                {
+                    "title": "Machine learning identifies genomic regions associated with yield in Coffea arabica",
+                    "doi": null,
+                    "doiLink": null,
+                    "year": null,
+                    "journalTitle": "N/A",
+                    "link": "https://proceedings.science/proceedings/100742/papers/344732",
+                    "source": "ORCID"
+                },
+                {
+                    "title": "Machine learning-based leaf trait selection and PTN architecture for characterizing DFE-tolerant phenotypes in semi-commercial clones of Eucalyptus spp.",
+                    "doi": null,
+                    "doiLink": null,
+                    "year": null,
+                    "journalTitle": "N/A",
+                    "link": "https://proceedings.science/proceedings/100742/papers/344873",
+                    "source": "ORCID"
                 }
             ]
         }
@@ -1726,17 +1756,17 @@
     "sourceStates": {
         "github": {
             "status": "current",
-            "last_valid_at": "2026-11-25T16:20:20",
+            "last_valid_at": "2026-12-16T16:28:47",
             "error_code": null
         },
         "google_scholar": {
             "status": "current",
-            "last_valid_at": "2026-12-09T21:08:22",
+            "last_valid_at": "2026-12-16T16:28:47",
             "error_code": null
         },
         "scopus": {
             "status": "current",
-            "last_valid_at": "2026-12-09T21:08:22",
+            "last_valid_at": "2026-12-16T16:28:47",
             "error_code": null
         },
         "web_of_science": {
@@ -1746,7 +1776,7 @@
         },
         "orcid": {
             "status": "current",
-            "last_valid_at": "2026-11-03T16:55:56",
+            "last_valid_at": "2026-12-16T16:28:47",
             "error_code": null
         }
     }
