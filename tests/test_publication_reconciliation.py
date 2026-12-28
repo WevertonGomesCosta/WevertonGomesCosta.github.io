@@ -1,6 +1,7 @@
 import copy
 import unittest
 
+from scripts import build_bibliometric_metrics as builder
 from scripts import publication_reconciliation as reconciliation
 from scripts import source_update_pipeline as pipeline
 
@@ -147,6 +148,40 @@ class TestPublicationReconciliation(unittest.TestCase):
             self.assertEqual(len(links), 1, source)
             self.assertEqual(links[0]["role"], "primary")
             self.assertEqual(links[0]["publication_id"], work["id"])
+
+    def test_weekly_refresh_adds_work_then_updates_citations_without_relinking(self):
+        sources = results_for_new_article()
+        scholar = sources["google_scholar"].payload["articles"][0]
+        reg, links = empty_registry(), empty_links()
+        for week, citations in enumerate((18, 19)):
+            scholar["cited_by"]["value"] = citations
+            result = reconciliation.reconcile_publications(
+                reg, links, sources,
+                resolve_doi=lambda doi: {
+                    "DOI": doi, "type": "journal-article",
+                    "title": ["A New Journal Article"],
+                    "container-title": ["Journal of Testing"],
+                    "published-online": {"date-parts": [[2026, 10, 20]]},
+                    "author": [{"given": "Weverton Gomes", "family": "Costa"}],
+                },
+                updated_at=("2026-12-23", "2026-12-30")[week],
+            )
+            self.assertEqual(len(result.promoted), 1 if week == 0 else 0)
+            if week:
+                self.assertEqual(result.source_links, original_links)
+            else:
+                original_links = copy.deepcopy(result.source_links)
+            reg, links = result.registry, result.source_links
+            fallback = {"academicData": {
+                name: source.payload for name, source in sources.items() if name != "github"
+            }}
+            metrics = builder.build_metrics(reg, links, fallback)["publications"]
+            self.assertEqual(len(metrics), 1)
+            row = metrics[reg["works"][0]["id"]]
+            self.assertEqual(row["google_scholar"]["citations"], citations)
+            self.assertEqual(row["google_scholar"]["record_id"], "Author:New")
+            self.assertEqual(row["orcid"]["record_id"], "doi:10.1000/new")
+            self.assertEqual(row["scopus"]["record_id"], "123")
 
     def test_rejects_non_journal_crossref_record(self):
         result = reconciliation.reconcile_publications(

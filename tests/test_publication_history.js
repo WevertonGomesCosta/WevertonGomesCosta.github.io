@@ -51,6 +51,8 @@ const Plotly = {
     newPlot(...args) { calls.push(args); return Promise.resolve(); },
     react(...args) { calls.push(args); return Promise.resolve(); }
 };
+// The expiry test controls both timestamps independently of the weekly refresh.
+fallback.sourceStates.scopus.last_valid_at = '2026-11-05T09:45:00';
 const FixedDate = class extends Date {
     static now() { return Date.parse('2026-11-05T13:00:00Z'); }
 };

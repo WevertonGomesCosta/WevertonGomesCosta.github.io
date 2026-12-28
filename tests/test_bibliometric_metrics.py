@@ -202,156 +202,82 @@ class TestBibliometricMetricsBuilder(unittest.TestCase):
         self.assertEqual(metric["record_id"], "Author:Stale")
 
     def test_scholar_alias_is_not_summed_and_order_is_irrelevant(self):
-        registry_payload = json.loads(
-            (ROOT / "academic-registry.json").read_text(encoding="utf-8")
-        )
-        links_payload = json.loads(
-            (ROOT / "bibliographic-source-links.json").read_text(
-                encoding="utf-8"
-            )
-        )
-        fallback_payload = json.loads(
-            (ROOT / "fallback-data.json").read_text(encoding="utf-8")
-        )
-
-        target_id = "journal-2021-genome-enabled-prediction-trait-complexity"
-        expected = builder.build_metrics(
-            registry_payload,
-            links_payload,
-            fallback_payload,
-        )
-        expected_scholar = expected["publications"][target_id]["google_scholar"]
-
-        changed = copy.deepcopy(fallback_payload)
-        articles = changed["academicData"]["google_scholar"]["articles"]
-        for article in articles:
-            link = article.get("link") or ""
-            if "citation_for_view=eJNKcHsAAAAJ:Se3iqnhoufwC" in link:
-                article["cited_by"] = {"value": 999}
-        articles.reverse()
-
-        rebuilt = builder.build_metrics(
-            registry_payload,
-            links_payload,
-            changed,
-        )
-        scholar = rebuilt["publications"][target_id]["google_scholar"]
-
-        self.assertEqual(scholar["citations"], 18)
-        self.assertEqual(
-            scholar["record_id"],
-            "eJNKcHsAAAAJ:qjMakFHDy7sC",
-        )
-        self.assertEqual(
-            scholar["alias_record_ids"],
-            ["eJNKcHsAAAAJ:Se3iqnhoufwC"],
-        )
-        self.assertEqual(scholar, expected_scholar)
-
-    def test_current_snapshot_status_counts_are_stable(self):
-        # Check the number of linked/absent records independently of whether
-        # an API is temporarily stale. Stale is a legitimate result of the
-        # transactional fallback policy, not evidence of lost publications.
-        metrics = builder.build_from_root(ROOT)
-        fallback = json.loads(
-            (ROOT / "fallback-data.json").read_text(encoding="utf-8")
-        )
-        total_publications = len(metrics["publications"])
-        self.assertEqual(total_publications, 34)
-
-        source_links = json.loads(
-            (ROOT / "bibliographic-source-links.json").read_text(
-                encoding="utf-8"
-            )
-        )
-        wos_linked = len({
-            link["publication_id"]
-            for link in source_links["sources"]["web_of_science"]["links"]
-            if link["role"] == "primary"
-        })
-        self.assertLessEqual(wos_linked, total_publications)
-
-        scholar_links = [
-            link
-            for link in source_links["sources"]["google_scholar"]["links"]
-            if link["role"] == "primary"
+        reg = registry(["paper"])
+        links = source_links_empty()
+        primary = dict(publication_id="paper", record_id="Author:Main",
+                       role="primary", match_basis="normalized_title")
+        alias = dict(primary, record_id="Author:Alias", role="alias",
+                     primary_record_id="Author:Main", match_basis="manual_duplicate_reconciliation")
+        links["sources"]["google_scholar"]["links"] = [primary, alias]
+        articles = [
+            {"link": "https://scholar.google.com/citations?citation_for_view=" + row["record_id"],
+             "cited_by": {"value": value}}
+            for row, value in [(primary, 18), (alias, 999)]
         ]
-        scholar_articles = fallback["academicData"]["google_scholar"][
-            "articles"
-        ]
-        scholar_index = {
-            builder.extract_record_id("google_scholar", article): article
-            for article in scholar_articles
-        }
-        self.assertEqual(len(scholar_index), len(scholar_articles))
+        fallback = {"academicData": {"google_scholar": {"articles": articles}}}
+        main = articles[0]
+        for value in (18, 19, 0, None):
+            main["cited_by"]["value"] = value
+            for _ in range(2):
+                articles.reverse()
+                result = builder.build_metrics(reg, links, fallback)
+                self.assertEqual(result["publications"]["paper"]["google_scholar"], {
+                    "record_id": "Author:Main", "alias_record_ids": ["Author:Alias"],
+                    "citations": value,
+                    "status": "observed" if value is not None else "value_unavailable",
+                })
 
-        for link in scholar_links:
-            self.assertIn(link["record_id"], scholar_index)
-
-        scholar_observed = sum(
-            builder.citation_value(
-                scholar_index[link["record_id"]],
-                source="google_scholar",
-                record_id=link["record_id"],
-            ) is not None
-            for link in scholar_links
-        )
-        scholar_unavailable = len(scholar_links) - scholar_observed
-
-        scholar_expected = {
-            "record_absent": total_publications - len(scholar_links)
-        }
-        if scholar_observed:
-            scholar_expected["observed"] = scholar_observed
-        if scholar_unavailable:
-            scholar_expected["value_unavailable"] = scholar_unavailable
-
-        expected_current = {
-            "google_scholar": scholar_expected,
-            "scopus": {
-                "observed": 24,
-                "record_absent": 10,
-            },
-            "web_of_science": {
-                "observed": wos_linked,
-                "record_absent": total_publications - wos_linked,
-            },
-            "orcid": {
-                "value_unavailable": 29,
-                "record_absent": 5,
-            },
-        }
-
-        for source, baseline in expected_current.items():
+    def test_current_metrics_match_every_canonical_work_and_source(self):
+        publications = builder.build_from_root(ROOT)["publications"]
+        catalog = json.loads((ROOT / "academic-registry.json").read_text(encoding="utf-8"))
+        fallback = json.loads((ROOT / "fallback-data.json").read_text(encoding="utf-8"))
+        sources = json.loads(
+            (ROOT / "bibliographic-source-links.json").read_text(encoding="utf-8")
+        )["sources"]
+        self.assertEqual(set(publications), {work["id"] for work in catalog["works"]})
+        self.assertEqual(len(publications), catalog["summary"]["total_records"])
+        for source, definition in sources.items():
             state = fallback["sourceStates"][source]["status"]
             self.assertIn(state, {"current", "stale", "unavailable"})
-            linked = baseline.get("observed", 0) + baseline.get(
-                "value_unavailable", 0
-            )
-            source_payload = fallback["academicData"].get(source, {})
-            if (
-                source == "scopus"
-                and source_payload.get("distribution") == "author_summary_only"
-            ):
-                expected_counts = {
-                    "value_unavailable": linked,
-                    "record_absent": baseline["record_absent"],
-                }
-            elif state == "stale":
-                expected_counts = {
-                    "stale": linked,
-                    "record_absent": baseline["record_absent"],
-                }
-            elif state == "unavailable":
-                expected_counts = {"source_unavailable": total_publications}
-            else:
-                expected_counts = baseline
-
-            counts = {}
-            for publication in metrics["publications"].values():
-                status = publication[source]["status"]
-                counts[status] = counts.get(status, 0) + 1
-            self.assertEqual(counts, expected_counts, source)
+            primary = {}
+            aliases = {}
+            for link in definition["links"]:
+                pid = link["publication_id"]
+                self.assertIn(pid, publications)
+                if link["role"] == "primary":
+                    self.assertNotIn(pid, primary)
+                    primary[pid] = link["record_id"]
+                else:
+                    self.assertEqual(link["role"], "alias")
+                    aliases.setdefault(pid, []).append(link["record_id"])
+            articles = fallback["academicData"].get(source, {}).get("articles", [])
+            index = {builder.extract_record_id(source, row): row for row in articles}
+            if source == "google_scholar":
+                self.assertEqual(len(index), len(articles))
+            for pid, row in publications.items():
+                with self.subTest(source=source, publication=pid):
+                    metric = row[source]
+                    rid = primary.get(pid)
+                    self.assertEqual(metric["record_id"], rid)
+                    self.assertCountEqual(metric["alias_record_ids"], aliases.get(pid, []))
+                    value = None
+                    if source != "scopus" and state == "unavailable":
+                        status = "source_unavailable"
+                    elif rid is None:
+                        status = "record_absent"
+                    elif source == "scopus":
+                        status = "value_unavailable"
+                    else:
+                        value = (index[rid].get("cited_by") or {}).get("value")
+                        if source == "orcid":
+                            self.assertIsNone(value)
+                        if source == "web_of_science":
+                            self.assertIsNotNone(value)
+                        status = "observed" if value is not None else "value_unavailable"
+                        if state == "stale":
+                            status = "stale"
+                    self.assertEqual(metric["status"], status)
+                    self.assertEqual(metric["citations"], value)
 
     def test_scopus_api_failure_changes_status_not_previous_citations(self):
         registry_payload = json.loads(
@@ -383,7 +309,10 @@ class TestBibliometricMetricsBuilder(unittest.TestCase):
                 self.assertIsNone(after["citations"])
             else:
                 self.assertEqual(after["status"], "record_absent")
-        self.assertEqual(linked_count, 24)
+        self.assertEqual(linked_count, sum(
+            link["role"] == "primary"
+            for link in links_payload["sources"]["scopus"]["links"]
+        ))
 
     def test_public_scopus_summary_excludes_document_citations(self):
         from scripts import scopus_public_data
