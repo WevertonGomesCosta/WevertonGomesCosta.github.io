@@ -1,64 +1,9 @@
 import json
 from pathlib import Path
-import re
-import unicodedata
+from urllib.parse import parse_qs, urlparse
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def legacy_normalize_identity_title(value):
-    if not value:
-        return ""
-    value = unicodedata.normalize("NFD", value)
-    value = "".join(
-        char for char in value if not unicodedata.combining(char)
-    )
-    value = re.sub(r"[‐‑‒–—−]", "-", value)
-    value = value.lower()
-    value = re.sub(r"[^a-z0-9]+", " ", value)
-    return " ".join(value.split())
-
-
-def legacy_scholar_count(work, scholar_articles):
-    target = legacy_normalize_identity_title(work.get("title", ""))
-    if not target:
-        return 0
-
-    match = next(
-        (
-            article
-            for article in scholar_articles
-            if legacy_normalize_identity_title(article.get("title", ""))
-            == target
-        ),
-        None,
-    )
-
-    if match is None:
-        for article in scholar_articles:
-            raw_title = article.get("title", "")
-            if not re.search(r"[.…]$", raw_title.strip()):
-                continue
-            candidate = legacy_normalize_identity_title(
-                re.sub(r"[.…]+$", "", raw_title)
-            )
-            if len(candidate) >= 60 and target.startswith(candidate):
-                match = article
-                break
-
-    if match is None:
-        return 0
-
-    cited_by = match.get("cited_by")
-    if isinstance(cited_by, dict):
-        value = cited_by.get("value")
-    else:
-        value = cited_by
-    try:
-        return int(value) if value is not None else 0
-    except (TypeError, ValueError):
-        return 0
 
 
 class TestBibliometricFrontendMigration(unittest.TestCase):
@@ -190,61 +135,32 @@ class TestBibliometricFrontendMigration(unittest.TestCase):
             },
         )
 
-    def test_current_canonical_scholar_counts_preserve_legacy_visible_values(self):
-        scholar_articles = self.fallback["academicData"][
-            "google_scholar"
-        ]["articles"]
-        source_links = json.loads(
-            (ROOT / "bibliographic-source-links.json").read_text(
-                encoding="utf-8"
-            )
-        )
-        linked_publications = {
-            link["publication_id"]
-            for link in source_links["sources"]["google_scholar"]["links"]
+    def test_visible_scholar_counts_follow_primary_record_even_with_duplicate_titles(self):
+        sources = json.loads(
+            (ROOT / "bibliographic-source-links.json").read_text(encoding="utf-8")
+        )["sources"]
+        primary = {
+            link["publication_id"]: link["record_id"]
+            for link in sources["google_scholar"]["links"]
             if link["role"] == "primary"
         }
-        mismatches = []
-
+        articles = self.fallback["academicData"]["google_scholar"]["articles"]
+        by_id = {
+            parse_qs(urlparse(article["link"]).query)["citation_for_view"][0]: article
+            for article in articles
+        }
+        state = self.fallback["sourceStates"]["google_scholar"]["status"]
         for work in self.registry["works"]:
-            is_citable = (
-                (
-                    work.get("type") == "journal_article"
-                    and work.get("status") == "published"
-                )
-                or work.get("type") == "preprint"
-            )
-            if not is_citable:
+            pid = work["id"]
+            metric = self.metrics["publications"][pid]["google_scholar"]
+            self.assertEqual(metric["record_id"], primary.get(pid), pid)
+            if state == "unavailable" or pid not in primary:
+                expected = "source_unavailable" if state == "unavailable" else "record_absent"
+                self.assertEqual(metric["status"], expected, pid)
+                self.assertIsNone(metric["citations"], pid)
                 continue
-
-            metric = self.metrics["publications"][work["id"]][
-                "google_scholar"
-            ]
-            if work["id"] not in linked_publications:
-                self.assertEqual(
-                    metric["status"], "record_absent", work["id"]
-                )
-                self.assertIsNone(metric["citations"], work["id"])
-                continue
-
-            legacy = legacy_scholar_count(work, scholar_articles)
-            current = (
-                metric["citations"]
-                if metric["status"] in {"observed", "stale"}
-                and metric["citations"] is not None
-                else 0
-            )
-            if current != legacy:
-                mismatches.append(
-                    {
-                        "publication_id": work["id"],
-                        "legacy": legacy,
-                        "current": current,
-                        "status": metric["status"],
-                    }
-                )
-
-        self.assertEqual(mismatches, [])
+            value = (by_id[primary[pid]].get("cited_by") or {}).get("value")
+            self.assertEqual(metric["citations"], value, pid)
 
     def test_runtime_uses_last_valid_value_for_stale_metric(self):
         self.assertIn(
