@@ -184,6 +184,12 @@
           "publication_id": "journal-2026-complex-and-non-linear-modeling-of-genotype-environment-interaction-via",
           "role": "primary",
           "match_basis": "normalized_title"
+        },
+        {
+          "record_id": "eJNKcHsAAAAJ:e5wmG9Sq2KIC",
+          "publication_id": "journal-2026-brs-cazumba-cassava-cultivar-for-industry-with-straight-stems-and",
+          "role": "primary",
+          "match_basis": "normalized_title"
         }
       ]
     },
@@ -653,6 +659,12 @@
         {
           "record_id": "doi:10.3390/agriculture16202290",
           "publication_id": "journal-2026-complex-and-non-linear-modeling-of-genotype-environment-interaction-via",
+          "role": "primary",
+          "match_basis": "doi"
+        },
+        {
+          "record_id": "doi:10.1590/1984-70332026v26n4c57",
+          "publication_id": "journal-2026-brs-cazumba-cassava-cultivar-for-industry-with-straight-stems-and",
           "role": "primary",
           "match_basis": "doi"
         }

@@ -1,17 +1,6 @@
 {
     "githubRepos": [
         {
-            "name": "Bayesian-ridge-regression-papaya",
-            "html_url": "https://github.com/WevertonGomesCosta/Bayesian-ridge-regression-papaya",
-            "homepage": "https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/",
-            "description": "Genomic prediction and selection in papaya using Bayesian regression, RR-BLUP, and GBLUP",
-            "language": "R",
-            "stargazers_count": 1,
-            "forks_count": 0,
-            "updated_at": "2026-11-06T23:31:57Z",
-            "topics": []
-        },
-        {
             "name": "WevertonGomesCosta.github.io",
             "html_url": "https://github.com/WevertonGomesCosta/WevertonGomesCosta.github.io",
             "homepage": "https://wevertongomescosta.github.io",
@@ -23,6 +12,58 @@
             "topics": [
                 "pessoal",
                 "site"
+            ]
+        },
+        {
+            "name": "sorteador-pelada",
+            "html_url": "https://github.com/WevertonGomesCosta/sorteador-pelada",
+            "homepage": "https://sorteador-pelada.streamlit.app/",
+            "description": "Aplicação web em Streamlit para montar times de pelada de forma equilibrada, utilizando otimização baseada em notas e atributos dos jogadores.",
+            "language": "Python",
+            "stargazers_count": 0,
+            "forks_count": 0,
+            "updated_at": "2026-11-05T11:25:13Z",
+            "topics": [
+                "google-sheets",
+                "optimization",
+                "pulp",
+                "python",
+                "sports-analytics",
+                "streamlit",
+                "streamlit-app",
+                "team-balancer",
+                "team-generator",
+                "web-app"
+            ]
+        },
+        {
+            "name": "Bayesian-ridge-regression-papaya",
+            "html_url": "https://github.com/WevertonGomesCosta/Bayesian-ridge-regression-papaya",
+            "homepage": "https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/",
+            "description": "Genomic prediction and selection in papaya using Bayesian regression, RR-BLUP, and GBLUP",
+            "language": "R",
+            "stargazers_count": 1,
+            "forks_count": 0,
+            "updated_at": "2026-11-06T23:31:57Z",
+            "topics": []
+        },
+        {
+            "name": "avaliacao-atletas",
+            "html_url": "https://github.com/WevertonGomesCosta/avaliacao-atletas",
+            "homepage": "https://wevertongomescosta.github.io/avaliacao-atletas/",
+            "description": "Sistema de avaliação coletiva entre atletas, com votação de nota, velocidade, movimentação e posição. Os dados são enviados para uma planilha Google via Apps Script.",
+            "language": "HTML",
+            "stargazers_count": 0,
+            "forks_count": 0,
+            "updated_at": "2026-12-22T19:13:05Z",
+            "topics": [
+                "avaliacao-atletas",
+                "forms",
+                "futebol",
+                "github-pages",
+                "google-apps-script",
+                "google-sheets",
+                "tailwind-css"
             ]
         },
         {
@@ -85,28 +126,6 @@
                 "rstats",
                 "snps",
                 "spectroscopy"
-            ]
-        },
-        {
-            "name": "sorteador-pelada",
-            "html_url": "https://github.com/WevertonGomesCosta/sorteador-pelada",
-            "homepage": "https://sorteador-pelada.streamlit.app/",
-            "description": "Aplicação web em Streamlit para montar times de pelada de forma equilibrada, utilizando otimização baseada em notas e atributos dos jogadores.",
-            "language": "Python",
-            "stargazers_count": 0,
-            "forks_count": 0,
-            "updated_at": "2026-11-05T11:25:13Z",
-            "topics": [
-                "google-sheets",
-                "optimization",
-                "pulp",
-                "python",
-                "sports-analytics",
-                "streamlit",
-                "streamlit-app",
-                "team-balancer",
-                "team-generator",
-                "web-app"
             ]
         },
         {
@@ -529,7 +548,7 @@
             "topics": []
         }
     ],
-    "lastUpdated": "16/12/2026 16:28",
+    "lastUpdated": "28/12/2026 20:09",
     "academicData": {
         "google_scholar": {
             "profile": {
@@ -540,8 +559,8 @@
                     "table": [
                         {
                             "citations": {
-                                "all": 218,
-                                "since_2021": 209
+                                "all": 224,
+                                "since_2021": 215
                             }
                         },
                         {
@@ -585,7 +604,7 @@
                         },
                         {
                             "year": 2022,
-                            "citations": 18,
+                            "citations": 19,
                             "publications": 5
                         },
                         {
@@ -605,7 +624,7 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 57,
+                            "citations": 62,
                             "publications": 6
                         }
                     ]
@@ -618,7 +637,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:9yKSN-GCB0IC",
                     "journalTitle": "Euphytica 215 (10), 178, 2019",
                     "cited_by": {
-                        "value": 36
+                        "value": 37
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -642,7 +661,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:M3ejUd6NZC8C",
                     "journalTitle": "Livestock Science 282, 105433, 2024",
                     "cited_by": {
-                        "value": 24
+                        "value": 25
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -654,7 +673,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:qjMakFHDy7sC",
                     "journalTitle": "Crop Science 61 (3), 1890-1902, 2021",
                     "cited_by": {
-                        "value": 18
+                        "value": 19
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -666,7 +685,7 @@
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:Wp0gIr-vW9MC",
                     "journalTitle": "Frontiers in Plant Science 15, 1483340, 2024",
                     "cited_by": {
-                        "value": 12
+                        "value": 13
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -733,22 +752,22 @@
                     "doiLink": null
                 },
                 {
-                    "title": "Multiple-trait model through Bayesian inference applied to flood-irrigated rice (Oryza sativa L)",
-                    "year": "2022",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:_FxGoFyzp5QC",
-                    "journalTitle": "Euphytica 218 (9), 124, 2022",
+                    "title": "Application of fuzzy logic for adaptability and stability studies in flood-irrigated rice (Oryza sativa)",
+                    "year": "2021",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:YsMSGLbcyi4C",
+                    "journalTitle": "Plant Breeding 140 (6), 1002-1010, 2021",
                     "cited_by": {
-                        "value": 7
+                        "value": 8
                     },
                     "source": "Google Scholar",
                     "doi": null,
                     "doiLink": null
                 },
                 {
-                    "title": "Application of fuzzy logic for adaptability and stability studies in flood-irrigated rice (Oryza sativa)",
-                    "year": "2021",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:YsMSGLbcyi4C",
-                    "journalTitle": "Plant Breeding 140 (6), 1002-1010, 2021",
+                    "title": "Multiple-trait model through Bayesian inference applied to flood-irrigated rice (Oryza sativa L)",
+                    "year": "2022",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:_FxGoFyzp5QC",
+                    "journalTitle": "Euphytica 218 (9), 124, 2022",
                     "cited_by": {
                         "value": 7
                     },
@@ -829,6 +848,18 @@
                     "doiLink": null
                 },
                 {
+                    "title": "Complex and Non-Linear Modeling of Genotype× Environment Interaction via Tree-Based Learning Algorithms and Shapley Decomposition",
+                    "year": "2026",
+                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:R3hNpaxXUhUC",
+                    "journalTitle": "Agriculture 16 (20), 2290, 2026",
+                    "cited_by": {
+                        "value": 2
+                    },
+                    "source": "Google Scholar",
+                    "doi": null,
+                    "doiLink": null
+                },
+                {
                     "title": "Comparison of Machine Learning Methods for Marker Identification in GWAS",
                     "year": "2026",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:ZeXyd9-uunAC",
@@ -859,18 +890,6 @@
                     "journalTitle": "Crop Breeding and Applied Biotechnology 20 (4), e30032042, 2020",
                     "cited_by": {
                         "value": 2
-                    },
-                    "source": "Google Scholar",
-                    "doi": null,
-                    "doiLink": null
-                },
-                {
-                    "title": "Complex and Non-Linear Modeling of Genotype× Environment Interaction via Tree-Based Learning Algorithms and Shapley Decomposition",
-                    "year": "2026",
-                    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:R3hNpaxXUhUC",
-                    "journalTitle": "Agriculture 16 (20), 2290, 2026",
-                    "cited_by": {
-                        "value": 1
                     },
                     "source": "Google Scholar",
                     "doi": null,
@@ -928,7 +947,7 @@
                     "title": "BRS Cazumbá: Cassava cultivar for industry, with straight stems and high production of planting material",
                     "year": "2026",
                     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=eJNKcHsAAAAJ&pagesize=100&citation_for_view=eJNKcHsAAAAJ:e5wmG9Sq2KIC",
-                    "journalTitle": "Crop Breeding and Applied Biotechnology 26 (4), e562526412-e562526412, 2026",
+                    "journalTitle": "Crop Breeding and Applied Biotechnology 26 (4), e562526412, 2026",
                     "cited_by": {
                         "value": null
                     },
@@ -1074,13 +1093,13 @@
             "source_name": "Scopus",
             "distribution": "author_summary_only",
             "profile": {
-                "total_publications": 24,
+                "total_publications": 25,
                 "cited_by": {
                     "table": [
                         {
                             "citations": {
-                                "all": 146,
-                                "since_2021": 144
+                                "all": 148,
+                                "since_2021": 146
                             }
                         },
                         {
@@ -1134,13 +1153,13 @@
                         },
                         {
                             "year": 2026,
-                            "citations": 40,
+                            "citations": 41,
                             "publications": 3
                         },
                         {
                             "year": 2027,
-                            "citations": 1,
-                            "publications": 0
+                            "citations": 2,
+                            "publications": 1
                         }
                     ]
                 }
@@ -1481,6 +1500,15 @@
                     "source": "ORCID"
                 },
                 {
+                    "title": "BRS Cazumbá: Cassava cultivar for industry, with straight stems and high production of planting material",
+                    "doi": "10.1590/1984-70332026v26n4c57",
+                    "doiLink": "https://doi.org/10.1590/1984-70332026v26n4c57",
+                    "year": "2026",
+                    "journalTitle": "Crop Breeding and Applied Biotechnology",
+                    "link": "https://doi.org/10.1590/1984-70332026v26n4c57",
+                    "source": "ORCID"
+                },
+                {
                     "title": "Beyond the Wood Log: Relationships Among Bark Anatomy, Stem Diameter, and Tolerance to Eucalypt Physiological Disorder (EPD) in Cultivated Clones of Eucalyptus grandis Hill Ex Maiden and E. urophylla T. Blake",
                     "doi": "10.3390/ijpb16040124",
                     "doiLink": "https://doi.org/10.3390/ijpb16040124",
@@ -1756,17 +1784,17 @@
     "sourceStates": {
         "github": {
             "status": "current",
-            "last_valid_at": "2026-12-16T16:28:47",
+            "last_valid_at": "2026-12-28T20:09:35",
             "error_code": null
         },
         "google_scholar": {
             "status": "current",
-            "last_valid_at": "2026-12-16T16:28:47",
+            "last_valid_at": "2026-12-28T20:09:35",
             "error_code": null
         },
         "scopus": {
             "status": "current",
-            "last_valid_at": "2026-12-16T16:28:47",
+            "last_valid_at": "2026-12-28T20:09:35",
             "error_code": null
         },
         "web_of_science": {
@@ -1776,7 +1804,7 @@
         },
         "orcid": {
             "status": "current",
-            "last_valid_at": "2026-12-16T16:28:47",
+            "last_valid_at": "2026-12-28T20:09:35",
             "error_code": null
         }
     }

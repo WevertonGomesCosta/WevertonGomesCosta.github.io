@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-28",
   "source_basis": {
     "lattes_generated_at": "2026-09-23T11:20:32-03:00",
     "note": "Canonical bibliography reconciled from the updated Lattes export and the repository bibliometric fallback sources. Bibliographic identity is kept separate from citation metrics."
   },
   "summary": {
-    "total_records": 34,
-    "published_journal_articles": 29,
+    "total_records": 35,
+    "published_journal_articles": 30,
     "published_preprints": 1,
     "accepted_journal_articles": 1,
     "published_book_chapters": 3,
@@ -1086,6 +1086,36 @@
         "Automatically reconciled from external bibliographic sources after Crossref journal-article verification."
       ],
       "publication_date": "2026-10-20"
+    },
+    {
+      "id": "journal-2026-brs-cazumba-cassava-cultivar-for-industry-with-straight-stems-and",
+      "type": "journal_article",
+      "status": "published",
+      "title": "BRS Cazumbá: Cassava cultivar for industry, with straight stems and high production of planting material",
+      "authors": [
+        "SANTOS, V. S.",
+        "ABREU, G. B.",
+        "OLIVEIRA, E. J.",
+        "SANTIAGO, C. M.",
+        "COSTA, W. G.",
+        "PEREIRA, H. D.",
+        "SILVEIRA, H. F."
+      ],
+      "year": 2026,
+      "publication_date": null,
+      "container_title": "Crop Breeding and Applied Biotechnology",
+      "doi": "10.1590/1984-70332026v26n4c57",
+      "source_presence": {
+        "lattes": null,
+        "orcid": true,
+        "google_scholar": true,
+        "scopus": false,
+        "web_of_science": false
+      },
+      "relations": [],
+      "source_notes": [
+        "Automatically reconciled from external bibliographic sources after Crossref journal-article verification."
+      ]
     }
   ]
 }

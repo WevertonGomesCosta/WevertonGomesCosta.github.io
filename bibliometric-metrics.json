@@ -107,7 +107,7 @@
     "journal-2019-coffee-factor-analysis": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 36,
+        "citations": 37,
         "record_id": "eJNKcHsAAAAJ:9yKSN-GCB0IC",
         "status": "observed"
       },
@@ -237,7 +237,7 @@
     "journal-2021-fuzzy-adaptability-flooded-rice": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 7,
+        "citations": 8,
         "record_id": "eJNKcHsAAAAJ:YsMSGLbcyi4C",
         "status": "observed"
       },
@@ -265,7 +265,7 @@
         "alias_record_ids": [
           "eJNKcHsAAAAJ:Se3iqnhoufwC"
         ],
-        "citations": 18,
+        "citations": 19,
         "record_id": "eJNKcHsAAAAJ:qjMakFHDy7sC",
         "status": "observed"
       },
@@ -551,7 +551,7 @@
     "journal-2024-cassava-drought-genomic-selection": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 12,
+        "citations": 13,
         "record_id": "eJNKcHsAAAAJ:Wp0gIr-vW9MC",
         "status": "observed"
       },
@@ -629,7 +629,7 @@
     "journal-2024-pig-body-weight-computer-vision": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 24,
+        "citations": 25,
         "record_id": "eJNKcHsAAAAJ:M3ejUd6NZC8C",
         "status": "observed"
       },
@@ -756,6 +756,32 @@
         "status": "observed"
       }
     },
+    "journal-2026-brs-cazumba-cassava-cultivar-for-industry-with-straight-stems-and": {
+      "google_scholar": {
+        "alias_record_ids": [],
+        "citations": null,
+        "record_id": "eJNKcHsAAAAJ:e5wmG9Sq2KIC",
+        "status": "value_unavailable"
+      },
+      "orcid": {
+        "alias_record_ids": [],
+        "citations": null,
+        "record_id": "doi:10.1590/1984-70332026v26n4c57",
+        "status": "value_unavailable"
+      },
+      "scopus": {
+        "alias_record_ids": [],
+        "citations": null,
+        "record_id": null,
+        "status": "record_absent"
+      },
+      "web_of_science": {
+        "alias_record_ids": [],
+        "citations": null,
+        "record_id": null,
+        "status": "record_absent"
+      }
+    },
     "journal-2026-comparison-ml-marker-identification-gwas": {
       "google_scholar": {
         "alias_record_ids": [],
@@ -785,7 +811,7 @@
     "journal-2026-complex-and-non-linear-modeling-of-genotype-environment-interaction-via": {
       "google_scholar": {
         "alias_record_ids": [],
-        "citations": 1,
+        "citations": 2,
         "record_id": "eJNKcHsAAAAJ:R3hNpaxXUhUC",
         "status": "observed"
       },
@@ -889,8 +915,8 @@
   },
   "schema_version": "1.0.0",
   "source_snapshot": {
-    "fallback_last_updated": "16/12/2026 16:28",
-    "registry_updated_at": "2026-11-09",
+    "fallback_last_updated": "28/12/2026 20:09",
+    "registry_updated_at": "2026-12-28",
     "source_links_schema_version": "1.0.0"
   }
 }
